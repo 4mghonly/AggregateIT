@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-07T09:50:33.406640+00:00",
+  "checked_at": "2026-12-08T11:52:00.312161+00:00",
   "total": 118,
-  "compatible": 59,
+  "compatible": 61,
   "regions": {
     "global": {
       "compatible": 10,
@@ -406,14 +406,14 @@
       ]
     },
     "sahel": {
-      "compatible": 4,
+      "compatible": 6,
       "configured": 6,
       "sources": [
         {
           "id": "s036",
           "name": "Studio Tamani",
-          "ok": false,
-          "reason": "exception_ConnectTimeout"
+          "ok": true,
+          "reason": "ok"
         },
         {
           "id": "s037",
@@ -442,8 +442,8 @@
         {
           "id": "s041",
           "name": "APS Senegal",
-          "ok": false,
-          "reason": "http_403"
+          "ok": true,
+          "reason": "ok"
         }
       ]
     },
@@ -833,8 +833,8 @@
       "feed_configured": true,
       "feed_ok": true,
       "feed_http": 200,
-      "entries": 34,
-      "recent_72h": 34,
+      "entries": 25,
+      "recent_72h": 25,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -854,8 +854,8 @@
       "feed_configured": true,
       "feed_ok": true,
       "feed_http": 200,
-      "entries": 29,
-      "recent_72h": 6,
+      "entries": 31,
+      "recent_72h": 8,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -882,7 +882,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.aljazeera.net",
-      "arabic_chars": 453
+      "arabic_chars": 417
     },
     {
       "id": "s004",
@@ -903,7 +903,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.france24.com",
-      "arabic_chars": 495
+      "arabic_chars": 480
     },
     {
       "id": "s005",
@@ -981,7 +981,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 10,
-      "recent_72h": 7,
+      "recent_72h": 4,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -1002,7 +1002,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 15,
-      "recent_72h": 15,
+      "recent_72h": 10,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -1206,7 +1206,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.irna.ir",
-      "arabic_chars": 396
+      "arabic_chars": 418
     },
     {
       "id": "s020",
@@ -1227,7 +1227,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.isna.ir",
-      "arabic_chars": 424
+      "arabic_chars": 429
     },
     {
       "id": "s021",
@@ -1242,13 +1242,13 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 30,
-      "recent_72h": 29,
+      "recent_72h": 30,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.mehrnews.com",
-      "arabic_chars": 322
+      "arabic_chars": 375
     },
     {
       "id": "s022",
@@ -1350,7 +1350,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "shafaq.com",
-      "arabic_chars": 431
+      "arabic_chars": 420
     },
     {
       "id": "s027",
@@ -1410,7 +1410,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.alsumaria.tv",
-      "arabic_chars": 404
+      "arabic_chars": 383
     },
     {
       "id": "s030",
@@ -1488,7 +1488,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.dabangasudan.org",
-      "arabic_chars": 374
+      "arabic_chars": 331
     },
     {
       "id": "s034",
@@ -1529,7 +1529,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "sudanwarmonitor.com",
-      "arabic_chars": 441
+      "arabic_chars": 442
     },
     {
       "id": "s036",
@@ -1539,16 +1539,18 @@
       "language": "fr",
       "enabled_before": true,
       "verification_status_before": "active",
-      "website_ok": false,
+      "website_ok": true,
       "feed_configured": true,
-      "feed_ok": false,
-      "feed_http": null,
-      "entries": 0,
-      "recent_72h": 0,
+      "feed_ok": true,
+      "feed_http": 200,
+      "entries": 10,
+      "recent_72h": 10,
       "bozo": false,
-      "production_compatible": false,
-      "reason": "exception_ConnectTimeout",
-      "website_error": "ConnectTimeout"
+      "production_compatible": true,
+      "reason": "ok",
+      "website_http": 200,
+      "feed_final_host": "www.studiotamani.org",
+      "arabic_chars": 0
     },
     {
       "id": "s037",
@@ -1611,7 +1613,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.alakhbar.info",
-      "arabic_chars": 364
+      "arabic_chars": 403
     },
     {
       "id": "s040",
@@ -1644,15 +1646,16 @@
       "verification_status_before": "active",
       "website_ok": true,
       "feed_configured": true,
-      "feed_ok": false,
-      "feed_http": 403,
-      "entries": 0,
-      "recent_72h": 0,
+      "feed_ok": true,
+      "feed_http": 200,
+      "entries": 10,
+      "recent_72h": 10,
       "bozo": false,
-      "production_compatible": false,
-      "reason": "http_403",
+      "production_compatible": true,
+      "reason": "ok",
       "website_http": 403,
-      "feed_final_host": "aps.sn"
+      "feed_final_host": "aps.sn",
+      "arabic_chars": 0
     },
     {
       "id": "s042",
@@ -1730,7 +1733,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.hespress.com",
-      "arabic_chars": 301
+      "arabic_chars": 269
     },
     {
       "id": "s046",
@@ -1745,13 +1748,13 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 10,
-      "recent_72h": 6,
+      "recent_72h": 8,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
       "website_http": 404,
       "feed_final_host": "www.madamasr.com",
-      "arabic_chars": 408
+      "arabic_chars": 289
     },
     {
       "id": "s047",
@@ -1791,7 +1794,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "libyaalahrar.tv",
-      "arabic_chars": 583
+      "arabic_chars": 565
     },
     {
       "id": "s049",
@@ -1824,8 +1827,8 @@
       "feed_configured": true,
       "feed_ok": true,
       "feed_http": 200,
-      "entries": 25,
-      "recent_72h": 25,
+      "entries": 26,
+      "recent_72h": 26,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -1900,7 +1903,7 @@
       "language": "en",
       "enabled_before": false,
       "verification_status_before": "failed",
-      "website_ok": false,
+      "website_ok": true,
       "feed_configured": true,
       "feed_ok": false,
       "feed_http": 410,
@@ -1909,7 +1912,7 @@
       "bozo": false,
       "production_compatible": false,
       "reason": "http_410",
-      "website_error": "ReadTimeout",
+      "website_http": 200,
       "feed_final_host": "pajhwok.com"
     },
     {
@@ -1931,7 +1934,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "amu.tv",
-      "arabic_chars": 352
+      "arabic_chars": 417
     },
     {
       "id": "s056",
@@ -2046,7 +2049,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 50,
-      "recent_72h": 4,
+      "recent_72h": 6,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -2067,7 +2070,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 10,
-      "recent_72h": 10,
+      "recent_72h": 7,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -2191,7 +2194,7 @@
       "reason": "ok",
       "website_http": 403,
       "feed_final_host": "www.enabbaladi.net",
-      "arabic_chars": 402
+      "arabic_chars": 348
     },
     {
       "id": "s069",
@@ -2212,7 +2215,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "sana.sy",
-      "arabic_chars": 435
+      "arabic_chars": 474
     },
     {
       "id": "s070",
@@ -2226,13 +2229,13 @@
       "feed_configured": true,
       "feed_ok": true,
       "feed_http": 200,
-      "entries": 91,
+      "entries": 95,
       "recent_72h": 0,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
       "website_http": 200,
-      "arabic_chars": 1248
+      "arabic_chars": 1052
     },
     {
       "id": "s071",
@@ -2285,8 +2288,8 @@
       "feed_configured": true,
       "feed_ok": true,
       "feed_http": 200,
-      "entries": 75,
-      "recent_72h": 32,
+      "entries": 73,
+      "recent_72h": 31,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -2366,7 +2369,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 50,
-      "recent_72h": 8,
+      "recent_72h": 6,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -2444,13 +2447,13 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 50,
-      "recent_72h": 50,
+      "recent_72h": 42,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "yemenat.net",
-      "arabic_chars": 421
+      "arabic_chars": 333
     },
     {
       "id": "s082",
@@ -2580,7 +2583,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 38,
-      "recent_72h": 8,
+      "recent_72h": 5,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -2639,7 +2642,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 100,
-      "recent_72h": 44,
+      "recent_72h": 43,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -2680,7 +2683,7 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 9,
-      "recent_72h": 1,
+      "recent_72h": 2,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
@@ -2726,7 +2729,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "palinfo.com",
-      "arabic_chars": 347
+      "arabic_chars": 342
     },
     {
       "id": "s096",
@@ -2867,7 +2870,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.yemenmonitor.com",
-      "arabic_chars": 409
+      "arabic_chars": 470
     },
     {
       "id": "s103",
@@ -2969,7 +2972,7 @@
       "production_compatible": true,
       "reason": "ok",
       "website_http": 200,
-      "arabic_chars": 906
+      "arabic_chars": 826
     },
     {
       "id": "s108",
@@ -2990,7 +2993,7 @@
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.masrawy.com",
-      "arabic_chars": 408
+      "arabic_chars": 428
     },
     {
       "id": "s109",
@@ -3026,13 +3029,13 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 50,
-      "recent_72h": 12,
+      "recent_72h": 36,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.alwatan.com.sa",
-      "arabic_chars": 342
+      "arabic_chars": 322
     },
     {
       "id": "s111",
@@ -3145,13 +3148,13 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 24,
-      "recent_72h": 0,
+      "recent_72h": 1,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.mediaoffice.abudhabi",
-      "arabic_chars": 571
+      "arabic_chars": 575
     },
     {
       "id": "s117",
@@ -3187,13 +3190,13 @@
       "feed_ok": true,
       "feed_http": 200,
       "entries": 24,
-      "recent_72h": 3,
+      "recent_72h": 4,
       "bozo": false,
       "production_compatible": true,
       "reason": "ok",
       "website_http": 200,
       "feed_final_host": "www.mediaoffice.abudhabi",
-      "arabic_chars": 544
+      "arabic_chars": 575
     }
   ]
 }
